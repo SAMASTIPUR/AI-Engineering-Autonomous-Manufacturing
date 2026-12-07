@@ -1,0 +1,5 @@
+material_id,material_name,chemical_formula,material_category,crystal_structure,deposition_method,substrate,film_thickness_nm,hardness_GPa,indentation_modulus_GPa,surface_roughness_nm,deposition_temperature_C,source
+COAT-TIN,Titanium Nitride,TiN,Hard Coating,,,,,,,,,
+COAT-TIALN,Titanium Aluminium Nitride,TiAlN,Hard Coating,,,,,,,,,
+COAT-ALN,Aluminium Nitride,AlN,Ceramic Thin Film,,,,,,,,,
+COAT-ZNO,Zinc Oxide,ZnO,Functional Thin Film,,,,,,,,,
