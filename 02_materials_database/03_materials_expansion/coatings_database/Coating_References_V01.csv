@@ -1,0 +1,5 @@
+reference_id,material_id,year,deposition_method,doi,source_type
+REF-TIN-001,COAT-TIN,2024,DC Magnetron Sputtering,10.1016/j.jallcom.2024.175217,Research Paper
+REF-TIALN-001,COAT-TIALN,2013,Filtered Vacuum Arc Evaporation,10.1016/j.surfcoat.2012.05.108,Research Paper
+REF-ALN-001,COAT-ALN,2019,Pulsed Laser Deposition,10.3390/coatings9030195,Research Paper
+REF-ZNO-001,COAT-ZNO,2008,Pulsed Laser Deposition,10.1007/s11671-008-9134-4,Research Paper
